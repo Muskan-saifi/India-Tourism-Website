@@ -1,0 +1,28 @@
+.custom-navbar {
+  padding: 10px 20px;
+  background-color: #7fccff;
+}
+
+.brand-heading {
+  color: #ffffff !important;
+  font-size: 24px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.custom-nav-link {
+  margin: 0 8px;
+  color: #1f2937 !important;
+  font-weight: 500;
+}
+
+.custom-nav-link:hover,
+.custom-nav-link.active {
+  color: #ffffff !important;
+}
+
+.dropdown-item:hover,
+.dropdown-item.active {
+  color: #ffffff;
+  background-color: #7fccff;
+}

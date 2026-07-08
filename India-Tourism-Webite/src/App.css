@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7fbff;
+}
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.not-found {
+  min-height: 350px;
+  padding: 80px 20px;
+  text-align: center;
+  background-color: #c8e2fa;
+}
+
+.not-found h2 {
+  margin-bottom: 12px;
+  color: #dc3545;
+}
+
+.not-found p {
+  color: #4b5563;
+}

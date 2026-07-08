@@ -1,0 +1,19 @@
+.simple-page {
+  min-height: 350px;
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #c8e2fa;
+}
+
+.simple-page h2 {
+  margin-bottom: 18px;
+  color: #1f2937;
+}
+
+.simple-page p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #4b5563;
+}

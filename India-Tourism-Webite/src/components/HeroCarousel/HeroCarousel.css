@@ -1,0 +1,14 @@
+.custom-carousel {
+  margin-top: 20px;
+}
+
+.carousel-image {
+  height: 400px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .carousel-image {
+    height: 250px;
+  }
+}
